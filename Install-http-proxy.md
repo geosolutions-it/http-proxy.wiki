@@ -7,5 +7,3 @@ The keyword "clean" is necessary if you want to clean the files and directories 
 With this command Maven builds your project reading the POM.xml file and it downloads all the binaries needed by the project into your local repository. A new folder namer "target" will be created in the actual directory: into this folder, created by Maven, you can find the build output, the final library or application that was being built and a file with .war extension.
 
 The next step is to open your web server (like Tomcat) and than open the manager section. In this section you can find the GUI that allow you to find in your file system the file with .war extension and deploy it.
-
-[Return to the overview page](wiki/Http Proxy Overview)
