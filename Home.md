@@ -8,3 +8,4 @@ You can find more informations in these links:
 * [Configure the Proxy](wiki/Configure Http Proxy).
 * [Testing Http Proxy](wiki/Testing Http Proxy).
 
+* [Building istructions](wiki/BuildingIstructions)
