@@ -1,0 +1,1 @@
+This section provides a detailed description of each part of the Http Proxy application. 
