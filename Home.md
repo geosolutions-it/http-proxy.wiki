@@ -5,4 +5,6 @@ If you want to import the project into an IDE please follow this [guide](wiki/Im
 
 If you want to install the Http Proxy application please follow this [guide](wiki/Install Http Proxy).
 
+If you want to find some informations about testing on Http Proxy you can read this [guide](wiki/Testing Http Proxy)
+
 
