@@ -8,4 +8,4 @@ With this command Maven builds your project reading the POM.xml file and it down
 
 The next step is to open your web server (like Tomcat) and than open the manager section. In this section you can find the GUI that allow you to find in your file system the file with .war extension and deploy it.
 
-[Return to the overview page](wiki/Home)
+[Return to the overview page](wiki/Http Proxy Overview)
