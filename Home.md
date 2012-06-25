@@ -3,8 +3,8 @@ The **Http Proxy** is an application situated between clients and servers. Clien
 
 You can find more informations in these links:
 
-*[Import the project into Eclipse](wiki/Import the project into Eclipse).
-*[Install the Http Proxy application](wiki/Install Http Proxy).
-*[Testing Http Proxy](wiki/Testing Http Proxy)
+* [Import the project into Eclipse](wiki/Import the project into Eclipse).
+* [Install the Http Proxy application](wiki/Install Http Proxy).
+* [Testing Http Proxy](wiki/Testing Http Proxy).
 
 
