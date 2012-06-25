@@ -7,5 +7,6 @@ You can find more informations in these links:
 * [Install the Http Proxy application](wiki/Install Http Proxy).
 * [Configure the Proxy](wiki/Configure Http Proxy).
 * [Testing Http Proxy](wiki/Testing Http Proxy).
+* [Components of the application](wiki/Components of Http Proxy)
 
 
