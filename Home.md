@@ -5,6 +5,7 @@ You can find more informations in these links:
 
 * [Import the project into Eclipse](wiki/Import the project into Eclipse).
 * [Install the Http Proxy application](wiki/Install Http Proxy).
+* [Configure the Proxy](wiki/Configure Http Proxy).
 * [Testing Http Proxy](wiki/Testing Http Proxy).
 
 
