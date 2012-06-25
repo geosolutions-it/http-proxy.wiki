@@ -1,1 +1,2 @@
-### Metadata Explorer Overview
+### What is Http Proxy
+The **Http Proxy** is an application situated between clients and servers. Clients, that are seeking resources from a particular server (like a web page for example), send the requests to the Proxy instead directly to the server. The main role of this component is to intercept these client's requests and to provide a mechanism in order to evaluates them in term of permissions. In order to accomplish this task it is necessary to configure correctly an Http Proxy's configuration file, specifying a list of host names, mime types, methods and requests that a client is allowed to do.
