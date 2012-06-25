@@ -3,9 +3,6 @@ The **Http Proxy** is a forward HTTP proxy to allow cross origin calls to extern
 
 You can find more informations in these links:
 
-* [Import the project into Eclipse](wiki/Import the project into Eclipse).
-* [Install the Http Proxy application](wiki/Install Http Proxy).
+* [Building istructions](wiki/Building Istructions)
 * [Configure the Proxy](wiki/Configure Http Proxy).
 * [Testing Http Proxy](wiki/Testing Http Proxy).
-
-* [Building istructions](wiki/Building Istructions)
