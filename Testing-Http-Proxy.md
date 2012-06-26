@@ -6,4 +6,4 @@ About this, it's important to know that in order to run some tests on Http Proxy
 
 or alternatively start it from the IDE with the file `Start.java`.
 
-After this, you must open the IDE and run the test case you want, right clicking in the desired test case and doing "Run As->JUnit Test".
+After this, you must open the IDE and run the test case you want. In order to do this you must do a right click in the desired test case and select "Run As->JUnit Test".
