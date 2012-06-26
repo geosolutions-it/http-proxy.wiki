@@ -1,5 +1,5 @@
-In this section you should find some informations about the test process of Http Proxy application.
-About this, it's important to know that in order to run some tests on Http Proxy, it's necessary to run the application with Jetty executing the follow command:
+In this section you should find some informations about the test process of Http-Proxy application.
+About this, it's important to know that in order to run some tests on Http-Proxy, it's necessary to run the application with Jetty executing the follow command:
 
     you@prompt:~$ cd http-proxy/
     you@prompt:~/http-proxy$ mvn jetty:run
