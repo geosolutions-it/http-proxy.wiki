@@ -20,6 +20,14 @@ In the previous section you can see a list of some properties for the connection
 	# #################
 	defaultStreamByteSize=1024
 
+	# ##################
+	# CONNECTION MANAGER
+	# ##################
+	timeout = 30000
+	connection_timeout = 30000
+	max_total_connections = 60
+	default_max_connections_per_host = 6
+
 In this section there is only a parameter: **defaultStreamByteSize*. It represents the default size of the stream.
 	
 	# ###########
