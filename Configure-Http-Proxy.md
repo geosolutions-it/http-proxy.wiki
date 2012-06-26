@@ -9,18 +9,18 @@ As just said before in the Home page of this Wiki, the Http-Proxy is a component
     max_total_connections = 60
     default_max_connections_per_host = 6
 
-In the previous section you can see a list of some properties for the connection manager:
-* **Timeout** defines the socket timeout for waiting for a new data or, put differently, represents the maximum period inactivity between two consecutive data packets.
+In the previous section, you can see a list of some properties for the connection manager:
+* **Timeout** defines the socket timeout for waiting for a new data or, put differently, represents the maximum inactivity period between two consecutive data packets.
 * **connection_timeout** determines the timeout until a connection is established.
-* **max_total_connections** represent the maximum total connections available.
-* **default_max_connection_per_host** represent the maximum total connections available per host.
+* **max_total_connections** represent the maximum number of total connections available.
+* **default_max_connection_per_host** represent the maximum number of total connections available per host.
 
 		# #################
 		# Stream Byte Size
 		# #################
 		defaultStreamByteSize=1024
 
-In this section there is only a parameter: **defaultStreamByteSize**. It represents the default size of the stream.
+In this section there is only a parameter: **defaultStreamByteSize**. It simply represents the default size of the stream.
 	
 	# ###########
 	# WHITE LISTS
@@ -44,6 +44,7 @@ The last section includes all white lists containing allowed request's parameter
 * **hostnameWhitelist** includes all host names allowed for this proxy
 * **mimetypeWhitelist** includes all content types allowed for this proxy
 * **methodsWhitelist** includes all HTTP methods allowed for this proxy
-* **reqtypeWhitelist** include request types allowed for this proxy
+* **reqtypeWhitelists parameters** are lists of regular expressions that provide the correct format for each specific allowed request.
 
-It's important to point out that if you want to add new rules in the configuration, you must edit this file. For example, if you like to add a new generic request for non standard services requests, you must add it with a regular expression in the **reqtypeWhitelist.fdh** field.
+It's important to point out that if you want to add new rules in the configuration, you must edit this file.
+For example, if you like to add a new generic request for non standard services requests, you must add it with a regular expression in the **reqtypeWhitelist.fdh** field.
