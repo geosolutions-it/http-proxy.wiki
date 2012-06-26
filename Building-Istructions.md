@@ -1,4 +1,4 @@
-In this page you can find all informations about the build and the deploy processes. If you want to install the Http Proxy application into your web server you must first open the prompt and go to the directory containing the POM.xml file. After that you must simply execute the follow command:
+In this page you can find all informations about the build and the deploy processes. If you want to install the Http-Proxy application into your web server you must first open the prompt and go to the directory containing the POM.xml file. After that you must simply execute the follow command:
 
 `mvn clean install`
 
