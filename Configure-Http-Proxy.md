@@ -23,7 +23,7 @@ In the previous section you can see a list of some properties for the connection
 	
 
 
-In this section there is only a parameter: **defaultStreamByteSize*. It represents the default size of the stream.
+In this section there is only a parameter: **defaultStreamByteSize**. It represents the default size of the stream.
 	
 	# ###########
 	# WHITE LISTS
@@ -43,4 +43,10 @@ In this section there is only a parameter: **defaultStreamByteSize*. It represen
 	reqtypeWhitelist.geostore = .*geostore.*
 	reqtypeWhitelist.fdh = (.*exist.*)|(.*xmlJsonTranslate.*)|(.*pdf.*)|(.*map.*)|(.*d.*)
 
-The last section includes all white lists containing allowed host names, mime types, methods, and various kind of requests. Editing this file in an appropriate way is possible to specify the desidered policy.
+The last section includes all white lists containing allowed request's parameters:
+* **hostnameWhitelist** includes all host names allowed for this proxy
+* **mimetypeWhitelist** includes all content types allowed for this proxy
+* **methodsWhitelist** includes all HTTP methods allowed for this proxy
+* **reqtypeWhitelist** include request types allowed for this proxy
+
+It's important to point out that if you want to add new rules in the configuration, you must edit this file. For example, if you like to add a new generic request for non standard services requests, you must add it with a regular expression in the **reqtypeWhitelist** field.
