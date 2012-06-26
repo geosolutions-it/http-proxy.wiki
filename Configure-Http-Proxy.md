@@ -1,4 +1,4 @@
-As just said before in the Home page of this Wiki, the Http Proxy is a component used in order to provide a mechanism that controls all incoming client's requests. This proxy must be configured with desidered policies. For this reason, in the `src/main/resources` folder there is a particular file named `proxy.properties` that rapresents the current configuration of the Proxy. The file is shown below:
+As just said before in the Home page of this Wiki, the Http-Proxy is a component used in order to provide a mechanism that controls all incoming client's requests. This proxy must be configured with desidered policies. For this reason, there is a particular file named `proxy.properties` that rapresents the current configuration of the Proxy. There are some sub-sections into the file.:
 
 
 	# ##################
@@ -7,12 +7,20 @@ As just said before in the Home page of this Wiki, the Http Proxy is a component
 	timeout = 30000
 	connection_timeout = 30000
 	max_total_connections = 60
-	default_max_connections_per_host = 6	
+	default_max_connections_per_host = 6
+
+In the previous section you can see a list of some properties for the connection manager:
+* **Timeout** defines the socket timeout for waiting for a new data or, put differently, represents the maximum period inactivity between two consecutive data packets.
+* **connection_timeout** determines the timeout until a connection is established.
+* **max_total_connections** represent the maximum total connections available.
+* **default_max_connection_per_host** represent the maximum total connections available per host.
 	
 	# #################
 	# Stream Byte Size
 	# #################
 	defaultStreamByteSize=1024
+
+In this section there is only a parameter: **defaultStreamByteSize*. It represents the default size of the stream.
 	
 	# ###########
 	# WHITE LISTS
@@ -32,6 +40,4 @@ As just said before in the Home page of this Wiki, the Http Proxy is a component
 	reqtypeWhitelist.geostore = .*geostore.*
 	reqtypeWhitelist.fdh = (.*exist.*)|(.*xmlJsonTranslate.*)|(.*pdf.*)|(.*map.*)|(.*d.*)
 
-You can easily see that there are some sub-sections into the file. The first provide some properties for the connection manager like timeout time, connection timeout time, max total connections allowed and the max number of connection per host.
-The second sub-section provides a parameter that rapresent the default stream byte size.
-The third sub-section is the section where are specified all white lists containing allowed host names, mime types, methods, and various kind of requests. Editing this file in an appropriate way is possible to specify the desidered policy.
+The last section includes all white lists containing allowed host names, mime types, methods, and various kind of requests. Editing this file in an appropriate way is possible to specify the desidered policy.
