@@ -14,6 +14,7 @@ In the previous section you can see a list of some properties for the connection
 * **connection_timeout** determines the timeout until a connection is established.
 * **max_total_connections** represent the maximum total connections available.
 * **default_max_connection_per_host** represent the maximum total connections available per host.
+
 	
 	# #################
 	# Stream Byte Size
