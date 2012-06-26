@@ -17,7 +17,7 @@ In the previous section you can see a list of some properties for the connection
 
 	
 	`# #################
-	# Stream Byte Size
+	 Stream Byte Size
 	# #################
 	defaultStreamByteSize=1024`
 	
