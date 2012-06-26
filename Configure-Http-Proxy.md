@@ -15,10 +15,10 @@ In the previous section you can see a list of some properties for the connection
 * **max_total_connections** represent the maximum total connections available.
 * **default_max_connection_per_host** represent the maximum total connections available per host.
 
-    # #################
-    # Stream Byte Size
-    # #################
-    defaultStreamByteSize=1024
+     # #################
+     # Stream Byte Size
+     # #################
+     defaultStreamByteSize=1024
 
 In this section there is only a parameter: **defaultStreamByteSize**. It represents the default size of the stream.
 	
