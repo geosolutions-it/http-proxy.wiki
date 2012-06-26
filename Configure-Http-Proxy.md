@@ -1,13 +1,13 @@
 As just said before in the Home page of this Wiki, the Http-Proxy is a component used in order to provide a mechanism that controls all incoming client's requests. This proxy must be configured with desidered policies. For this reason, there is a particular file named `proxy.properties` that rapresents the current configuration of the Proxy. There are some sub-sections into the file.:
 
 
-	# ##################
-	# CONNECTION MANAGER
-	# ##################
-	timeout = 30000
-	connection_timeout = 30000
-	max_total_connections = 60
-	default_max_connections_per_host = 6
+    # ##################
+    # CONNECTION MANAGER
+    # ##################
+    timeout = 30000
+    connection_timeout = 30000
+    max_total_connections = 60
+    default_max_connections_per_host = 6
 
 In the previous section you can see a list of some properties for the connection manager:
 * **Timeout** defines the socket timeout for waiting for a new data or, put differently, represents the maximum period inactivity between two consecutive data packets.
@@ -16,10 +16,10 @@ In the previous section you can see a list of some properties for the connection
 * **default_max_connection_per_host** represent the maximum total connections available per host.
 
 	
-		# #################
-		# Stream Byte Size
-		# #################
-		defaultStreamByteSize=1024
+    # #################
+    # Stream Byte Size
+    # #################
+    defaultStreamByteSize=1024
 	
 
 
