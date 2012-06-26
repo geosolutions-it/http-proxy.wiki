@@ -1,6 +1,6 @@
 The first step of this process is to get a copy of the source code of the application from GitHub. In order to do this, **you have to install [Git](http://git-scm.com/) in your machine**. If you have already installed it, you are ready to get the code of the Http-Proxy application executing these command:
 
-    you@prompt:~$ mkdir http-proxy/
+    you@prompt:~$ mkdir http-proxy
     you@prompt:~$ cd http-proxy/
     you@prompt:~/http-proxy$ git clone https://github.com/geosolutions-it/http-proxy.git
 
