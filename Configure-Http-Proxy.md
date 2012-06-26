@@ -49,4 +49,4 @@ The last section includes all white lists containing allowed request's parameter
 * **methodsWhitelist** includes all HTTP methods allowed for this proxy
 * **reqtypeWhitelist** include request types allowed for this proxy
 
-It's important to point out that if you want to add new rules in the configuration, you must edit this file. For example, if you like to add a new generic request for non standard services requests, you must add it with a regular expression in the **reqtypeWhitelist** field.
+It's important to point out that if you want to add new rules in the configuration, you must edit this file. For example, if you like to add a new generic request for non standard services requests, you must add it with a regular expression in the **reqtypeWhitelist.fdh** field.
