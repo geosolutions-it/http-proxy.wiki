@@ -10,7 +10,7 @@ As just said before in the Home page of this Wiki, the Http-Proxy is a component
     default_max_connections_per_host = 6
 
 In the previous section, you can see a list of some properties for the connection manager:
-* **Timeout** defines the socket timeout for waiting for a new data or, put differently, represents the maximum inactivity period between two consecutive data packets.
+* **timeout** defines the socket timeout for waiting for a new data or, put differently, represents the maximum inactivity period between two consecutive data packets.
 * **connection_timeout** determines the timeout until a connection is established.
 * **max_total_connections** represent the maximum number of total connections available.
 * **default_max_connection_per_host** represent the maximum number of total connections available per host.
