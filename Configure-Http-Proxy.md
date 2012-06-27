@@ -49,8 +49,8 @@ The last section includes all white lists containing allowed request's parameter
 It's important to point out that if you want to add new rules in the configuration, you must edit this file.
 For example, if you like to add a new generic request for non standard services requests, you must add it with a regular expression in the **reqtypeWhitelist.fdh** field.
 
-**IF YOU WANT THAT THE PROXY DOESN'T CONSIDER A PARTICULAR WHITELIST IN THE CONFIGURATION FILE, YOU MUST BE SURE THAT THIS WHITELIST DOESN'T CONTAIN ANY REGULAR EXPRESSION OR, ALTERNATIVELY, YOU HAVE TO COMMENT THE LINE WITH THE "#" CHARACTER IN THIS WAY:**
+**If you want that the prooxy doesn't consider a particular whitelist in the configuration file, you must be sure that this whitelist doesn't contain any regular expression or, alternatively, you have to comment the line with the "#" character in this way:**
 
     #hostsWhitelist = 127.0.0.1
 
-**IN THIS WAY, FOR EXAMPLE, THE "hostWhitelist" WILL BE INGORED BY THE PROXY DURING THE CONFIGURATION**
+**Doing this, for example, the "hostWhitelist" will be ignored by the proxy during the configuration**
