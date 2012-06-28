@@ -6,3 +6,4 @@ You can find more informations in these links:
 * [Building istructions](wiki/Building Istructions).
 * [Configure the Proxy](wiki/Configure Http-Proxy).
 * [Testing Http-Proxy](wiki/Testing Http-Proxy).
+* [UML Class Diagram](wiki/UML Class Diagram).
