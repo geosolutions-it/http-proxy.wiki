@@ -3,7 +3,7 @@ The **Http-Proxy** is a forward HTTP proxy to allow cross origin calls to extern
 
 You can find more informations in these links:
 
-* [Building istructions](wiki/Building Istructions).
-* [Configure the Proxy](wiki/Configure Http-Proxy).
-* [Testing Http-Proxy](wiki/Testing Http-Proxy).
-* [UML Class Diagram](wiki/UML Class Diagram).
+* [Building istructions](wiki/Building Istructions)
+* [Configuring the Proxy](wiki/Configure Http-Proxy)
+* [Testing Http-Proxy](wiki/Testing Http-Proxy)
+* [UML Class Diagram](wiki/UML Class Diagram)
