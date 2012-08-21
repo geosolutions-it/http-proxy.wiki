@@ -7,3 +7,5 @@ You can find more informations in these links:
 * [Configuring the Proxy](wiki/Configuring Http-Proxy)
 * [Testing Http-Proxy](wiki/Testing Http-Proxy)
 * [UML Class Diagram](wiki/UML Class Diagram)
+
+The latest and greatest release is 1.0.1. The downloadable war can be found [here](http://demo.geo-solutions.it/share/github/http-proxy/downloads/1.0.1/)
