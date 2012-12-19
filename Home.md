@@ -8,4 +8,4 @@ You can find more informations in these links:
 * [Testing Http-Proxy](wiki/Testing Http-Proxy)
 * [UML Class Diagram](wiki/UML Class Diagram)
 
-The latest and greatest release is 1.0.1. The downloadable war can be found [here](http://demo.geo-solutions.it/share/github/http-proxy/downloads/1.0.1/)
+The latest and greatest release is 1.0.2. The downloadable war can be found [here](http://maven.geo-solutions.it/proxy/http_proxy/1.0.2/http_proxy-1.0.2.war)
