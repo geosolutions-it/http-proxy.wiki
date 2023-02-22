@@ -3,9 +3,9 @@ The **Http-Proxy** is a forward HTTP proxy to allow cross origin calls to extern
 
 You can find more informations in these links:
 
-* [Building istructions](wiki/Building Istructions)
-* [Configuring the Proxy](wiki/Configuring Http-Proxy)
-* [Testing Http-Proxy](wiki/Testing Http-Proxy)
-* [UML Class Diagram](wiki/UML Class Diagram)
+* [Building istructions](https://github.com/geosolutions-it/http-proxy/wiki/Building-Istructions)
+* [Configuring the Proxy](https://github.com/geosolutions-it/http-proxy/wiki/Configuring-Http-Proxy)
+* [Testing Http-Proxy](https://github.com/geosolutions-it/http-proxy/wiki/Testing-Http-Proxy)
+* [UML Class Diagram](https://github.com/geosolutions-it/http-proxy/wiki/Uml-class-diagram)
 
 The latest and greatest release is 1.0.4. The downloadable war can be found [here](http://maven.geo-solutions.it/proxy/http_proxy/1.0.4/http_proxy-1.0.4.war)
